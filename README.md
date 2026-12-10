@@ -7,4 +7,5 @@ Just to keep a count of what I've solved so far
 | 3 | Done | - |
 | 4 | Done | Done |
 | 5 | Done | In progress |
+| 6 | Done | In progress |
 
